@@ -1,6 +1,13 @@
 {
  "versions": [
   {
+   "version": "1.15.6",
+   "notes": [
+    "Apps that need your password to replace (such as Tailscale, which installs as the system) are now backed up by Keel before the update, as you, so Undo and backup expiry work for them like for any other app. If that backup can't be made, Keel stops before changing anything.",
+    "An update now counts as done once the new app is in place: a problem tidying up afterwards is written to Activity's log instead of showing the update as failed, and the app is opened again as usual."
+   ]
+  },
+  {
    "version": "1.15.5",
    "notes": [
     "Tailscale's updates now come straight from Tailscale (through Keel's catalog), so a new version shows on Updates even while Homebrew hasn't caught up.",

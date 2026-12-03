@@ -104,6 +104,13 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.6</h2>
+    <ul>
+  <li>Apps that need your password to replace (such as Tailscale, which installs as the system) are now backed up by Keel before the update, as you, so Undo and backup expiry work for them like for any other app. If that backup can&#x27;t be made, Keel stops before changing anything.</li>
+  <li>An update now counts as done once the new app is in place: a problem tidying up afterwards is written to Activity&#x27;s log instead of showing the update as failed, and the app is opened again as usual.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.5</h2>
     <ul>
   <li>Tailscale&#x27;s updates now come straight from Tailscale (through Keel&#x27;s catalog), so a new version shows on Updates even while Homebrew hasn&#x27;t caught up.</li>
