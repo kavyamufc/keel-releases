@@ -3,6 +3,27 @@
     <channel>
         <title>Keel</title>
         <item>
+            <title>1.15.5</title>
+            <pubDate>Thu, 03 Dec 2026 11:36:50 +0530</pubDate>
+            <sparkle:version>280</sparkle:version>
+            <sparkle:shortVersionString>1.15.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+  <li>Tailscale&#x27;s updates now come straight from Tailscale (through Keel&#x27;s catalog), so a new version shows on Updates even while Homebrew hasn&#x27;t caught up.</li>
+  <li>Update feeds that give their download as a plain file name (like Tailscale&#x27;s) now work: Keel reads it against the feed&#x27;s address, as Sparkle does.</li>
+</ul>
+]]></description>
+            <enclosure url="https://kavyamufc.github.io/keel-releases/Keel-1.15.5.zip" length="6381500" type="application/octet-stream" sparkle:edSignature="Mmo5rT4W8wWe3+E1k3amkI8vQjyS3VPzZLhp5tgTFXzWOZ9Ip0EcND6PAuwCeIoDs6cC8CBf0QXq6RT1sm6ACg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel280-278.delta" sparkle:deltaFrom="278" length="295634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UHUGKe65EfKOrISdS8szKPtnt+iC/A+9uPw4fWrLOgbCh531dnRdfOnRf+jeRxxklV2U18FZfV7No35R6XViAQ=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel280-276.delta" sparkle:deltaFrom="276" length="574902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6okI9AEOY0mIymfd3A8dSQO4uJzREc8cMoAzXZGE1zJGfc90uwsr7IyLMdqlnKnTykluasWldnmoKjY1IUnfBw=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel280-265.delta" sparkle:deltaFrom="265" length="590250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MtezH40LdUDjPILgz8pGVGB1v2HxB7AH5CopIYSk0Hk65vz9BSlXOCUGM/J/jeNJDK5mRnFoJa1SNQPHUejtDQ=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel280-259.delta" sparkle:deltaFrom="259" length="591666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NLV30mRfU3wiZ4S0XhysykxKdqeJvUvceC9MADJRTwSed3HI1x0rTjxXt+kMUzMH2j47BWyYST8o88rHSf9xAg=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel280-254.delta" sparkle:deltaFrom="254" length="738170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tW06kecSw7+p43LkE9MCNxUtArwNTFIZeUzC7CVPpZzV9DKwr6rYs/7oxs95FhHBi1Y6dXPx9NeHUEnRVjLpBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.15.4</title>
             <pubDate>Fri, 27 Nov 2026 13:22:18 +0530</pubDate>
             <sparkle:version>278</sparkle:version>
@@ -41,25 +62,6 @@
                 <enclosure url="https://kavyamufc.github.io/keel-releases/Keel276-254.delta" sparkle:deltaFrom="254" length="629766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JNypMFpXUpeTrbgrEBh6wEsbSOMEyuCftV146YbxVAjsAKLgmbufXdg5VAdPYnNKIYh5C+lpD2CY4VgFI90oBQ=="/>
                 <enclosure url="https://kavyamufc.github.io/keel-releases/Keel276-251.delta" sparkle:deltaFrom="251" length="833522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2ogTJDiRUCxVCVxCTQCkFu02/FaOCvGIWqYA6hr0QaJIMbQ0NArpFQYMteNggIsrXTL3+YSNB3XmnfRGVFRyDA=="/>
                 <enclosure url="https://kavyamufc.github.io/keel-releases/Keel276-247.delta" sparkle:deltaFrom="247" length="862462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lhcvRkFkp0oMBuaouzo6wj14sD2kP7rZCpaq+dCCcgRHSSxmp6oexnepl9z1z2UHn7kkU47TTT8+jykcJmTxBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.15.2</title>
-            <pubDate>Thu, 26 Nov 2026 16:12:12 +0530</pubDate>
-            <sparkle:version>265</sparkle:version>
-            <sparkle:shortVersionString>1.15.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-  <li>Support Keel now has a Buy Me a Coffee button (buymeacoffee.com/kavyaarya). Donations go towards an Apple Developer ID so Keel opens without security warnings. GitHub Sponsors follows once GitHub approves it.</li>
-</ul>
-]]></description>
-            <enclosure url="https://kavyamufc.github.io/keel-releases/Keel-1.15.2.zip" length="6376422" type="application/octet-stream" sparkle:edSignature="WdsMTcP+FvU0Jpt40Gd5jD/qyMiPS3+cyyFuOT6GEurjkb4waO5dB5QuArNaank+JUGX/7fm+b6Flg+mbtT6Cw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel265-259.delta" sparkle:deltaFrom="259" length="125278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HbjRbdUK4gr4h0KuLfTMXvdQKZrG9IBIn1uFTuuISFmZfKzVj7F7s0njHrGj4YVW9XonTd00BGuqcjrXN8x3Ag=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel265-251.delta" sparkle:deltaFrom="251" length="833054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y9t+ggGrtOdJ/xHcA9Dd2NalMZAghbj833jxWGZqfXB9ARHxGjFu+9PrUPjbAg1Lz8JGF8S09Rpm/16u2G+9BA=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel265-247.delta" sparkle:deltaFrom="247" length="850514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QLTNvoWeOX67m96nwLrMN/rLIfdTyl9AJbxqIS8CGLV+Pihre3e+7CATKjNEo2mgPmYueh+rtmFaVFyrJdc1CA=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel265-243.delta" sparkle:deltaFrom="243" length="895610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dXWJ1wq1DiVDGuozS/LV0Pz1XwXXN18yEdzsilxWp4xbkuDUcv5GJWFucfoBIFKScinWIQLu8jzjPl6hJhBdDg=="/>
             </sparkle:deltas>
         </item>
     </channel>

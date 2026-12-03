@@ -1,6 +1,13 @@
 {
  "versions": [
   {
+   "version": "1.15.5",
+   "notes": [
+    "Tailscale's updates now come straight from Tailscale (through Keel's catalog), so a new version shows on Updates even while Homebrew hasn't caught up.",
+    "Update feeds that give their download as a plain file name (like Tailscale's) now work: Keel reads it against the feed's address, as Sparkle does."
+   ]
+  },
+  {
    "version": "1.15.4",
    "notes": [
     "Claude: Keel no longer offers a new version before Claude's own updater has offered it to your Mac. Anthropic hands each version out in stages; until it's your Mac's turn the row reads \"Claude updates itself · 7.37095.0 out, not yet offered to this Mac\", isn't counted and isn't in Update All. Once Claude has downloaded it, the row says \"ready: restart Claude to install\" with Restart Claude. To install it now anyway, use Update Anyway in the row's ⋯ menu."
