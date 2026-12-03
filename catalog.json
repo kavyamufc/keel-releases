@@ -22,6 +22,14 @@
       "kind": "github",
       "source": "vorssaint/vorssaint-utils",
       "notes": "The developer's GitHub releases; Homebrew's vorssaint cask lagged (3.4.4 while GitHub had 3.4.5, 2026-11-25). Vorssaint has no Sparkle feed."
+    },
+    "io.tailscale.ipn.macsys": {
+      "name": "Tailscale",
+      "kind": "json",
+      "source": "https://pkgs.tailscale.com/stable/?mode=json",
+      "keyPath": "MacZipsVersion",
+      "download": "https://pkgs.tailscale.com/stable/Tailscale-{version}-macos.zip",
+      "notes": "Tailscale's standalone app chooses its Sparkle feed in code (no SUFeedURL in Info.plist); Homebrew's tailscale-app cask lagged (1.104.7 while Tailscale had 1.106.3, 2026-12-03). Stable track."
     }
   },
   "security": {
