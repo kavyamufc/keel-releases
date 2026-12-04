@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.7 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.8 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,12 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.8 · 4 Dec</h3>
+    <ul>
+  <li>During an update run, Updates keeps what needs you (a question or an error) at the top, then what is downloading or installing, then updates you didn&#x27;t start, and moves finished apps to the bottom. The Homebrew page does the same during a Homebrew run.</li>
+  <li>Comet&#x27;s update no longer fails with &quot;code signature is broken&quot;: Keel removes leftover Finder information from its own downloaded copy before the signature check, which is otherwise as strict as before. Versions refused for their signature earlier are checked again.</li>
+  <li>A row no longer says &quot;ready: restart to install&quot; (or offers an update) for a version that is already installed.</li>
+</ul>
     <h3>1.15.7 · 4 Dec</h3>
     <ul>
   <li>Keel follows Homebrew when it renames a cask (Cursor&#x27;s cask is now grok-build-app), so renamed apps keep their Homebrew updates.</li>
@@ -149,11 +155,6 @@
     <ul>
   <li>Apps that need your password to replace (such as Tailscale, which installs as the system) are now backed up by Keel before the update, as you, so Undo and backup expiry work for them like for any other app. If that backup can&#x27;t be made, Keel stops before changing anything.</li>
   <li>An update now counts as done once the new app is in place: a problem tidying up afterwards is written to Activity&#x27;s log instead of showing the update as failed, and the app is opened again as usual.</li>
-</ul>
-    <h3>1.15.5 · 3 Dec</h3>
-    <ul>
-  <li>Tailscale&#x27;s updates now come straight from Tailscale (through Keel&#x27;s catalog), so a new version shows on Updates even while Homebrew hasn&#x27;t caught up.</li>
-  <li>Update feeds that give their download as a plain file name (like Tailscale&#x27;s) now work: Keel reads it against the feed&#x27;s address, as Sparkle does.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>

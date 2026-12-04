@@ -104,6 +104,14 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.8</h2>
+    <ul>
+  <li>During an update run, Updates keeps what needs you (a question or an error) at the top, then what is downloading or installing, then updates you didn&#x27;t start, and moves finished apps to the bottom. The Homebrew page does the same during a Homebrew run.</li>
+  <li>Comet&#x27;s update no longer fails with &quot;code signature is broken&quot;: Keel removes leftover Finder information from its own downloaded copy before the signature check, which is otherwise as strict as before. Versions refused for their signature earlier are checked again.</li>
+  <li>A row no longer says &quot;ready: restart to install&quot; (or offers an update) for a version that is already installed.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.7</h2>
     <ul>
   <li>Keel follows Homebrew when it renames a cask (Cursor&#x27;s cask is now grok-build-app), so renamed apps keep their Homebrew updates.</li>
