@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "version": "1.15.9",
+   "notes": [
+    "An app that updates itself (or that you update outside Keel) now leaves Updates the moment its new version lands on disk: \"open it to install\" and \"ready: restart to install\" lines go away at once, without waiting for a check."
+   ]
+  },
+  {
    "version": "1.15.8",
    "notes": [
     "During an update run, Updates keeps what needs you (a question or an error) at the top, then what is downloading or installing, then updates you didn't start, and moves finished apps to the bottom. The Homebrew page does the same during a Homebrew run.",
