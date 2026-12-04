@@ -104,6 +104,14 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.7</h2>
+    <ul>
+  <li>Keel follows Homebrew when it renames a cask (Cursor&#x27;s cask is now grok-build-app), so renamed apps keep their Homebrew updates.</li>
+  <li>Cursor (now Grok Build) waits for its own update service, like Claude: while Homebrew is ahead, the row reads &quot;Grok Build updates itself · 3.33.17 out, not yet offered to this Mac&quot;, isn&#x27;t counted and isn&#x27;t in Update All. Update Anyway in the row&#x27;s ⋯ menu installs it now.</li>
+  <li>Apps that update through their developer&#x27;s installer, such as Logi Options+, now show on Updates when a newer version is out (&quot;updates itself, open it to install&quot;) with Open. They aren&#x27;t counted or included in Update All.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.6</h2>
     <ul>
   <li>Apps that need your password to replace (such as Tailscale, which installs as the system) are now backed up by Keel before the update, as you, so Undo and backup expiry work for them like for any other app. If that backup can&#x27;t be made, Keel stops before changing anything.</li>

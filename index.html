@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.6 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.7 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,12 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.7 · 4 Dec</h3>
+    <ul>
+  <li>Keel follows Homebrew when it renames a cask (Cursor&#x27;s cask is now grok-build-app), so renamed apps keep their Homebrew updates.</li>
+  <li>Cursor (now Grok Build) waits for its own update service, like Claude: while Homebrew is ahead, the row reads &quot;Grok Build updates itself · 3.33.17 out, not yet offered to this Mac&quot;, isn&#x27;t counted and isn&#x27;t in Update All. Update Anyway in the row&#x27;s ⋯ menu installs it now.</li>
+  <li>Apps that update through their developer&#x27;s installer, such as Logi Options+, now show on Updates when a newer version is out (&quot;updates itself, open it to install&quot;) with Open. They aren&#x27;t counted or included in Update All.</li>
+</ul>
     <h3>1.15.6 · 3 Dec</h3>
     <ul>
   <li>Apps that need your password to replace (such as Tailscale, which installs as the system) are now backed up by Keel before the update, as you, so Undo and backup expiry work for them like for any other app. If that backup can&#x27;t be made, Keel stops before changing anything.</li>
@@ -148,10 +154,6 @@
     <ul>
   <li>Tailscale&#x27;s updates now come straight from Tailscale (through Keel&#x27;s catalog), so a new version shows on Updates even while Homebrew hasn&#x27;t caught up.</li>
   <li>Update feeds that give their download as a plain file name (like Tailscale&#x27;s) now work: Keel reads it against the feed&#x27;s address, as Sparkle does.</li>
-</ul>
-    <h3>1.15.4 · 27 Nov</h3>
-    <ul>
-  <li>Claude: Keel no longer offers a new version before Claude&#x27;s own updater has offered it to your Mac. Anthropic hands each version out in stages; until it&#x27;s your Mac&#x27;s turn the row reads &quot;Claude updates itself · 7.37095.0 out, not yet offered to this Mac&quot;, isn&#x27;t counted and isn&#x27;t in Update All. Once Claude has downloaded it, the row says &quot;ready: restart Claude to install&quot; with Restart Claude. To install it now anyway, use Update Anyway in the row&#x27;s ⋯ menu.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>
