@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.9 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.10 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,12 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.10 · 5 Dec</h3>
+    <ul>
+  <li>A Homebrew update is offered only once Homebrew on your Mac has that version. If its catalog is behind, Keel refreshes it during the check; no more &quot;The installer reported success, but … is still …&quot; when Homebrew lags its website.</li>
+  <li>Each row stops spinning the moment its own app is done, showing &quot;Updated to …&quot; or its error, instead of waiting for the whole run.</li>
+  <li>Apps updated in a run stay at the bottom of Updates until the next check.</li>
+</ul>
     <h3>1.15.9 · 4 Dec</h3>
     <ul>
   <li>An app that updates itself (or that you update outside Keel) now leaves Updates the moment its new version lands on disk: &quot;open it to install&quot; and &quot;ready: restart to install&quot; lines go away at once, without waiting for a check.</li>
@@ -148,12 +154,6 @@
   <li>During an update run, Updates keeps what needs you (a question or an error) at the top, then what is downloading or installing, then updates you didn&#x27;t start, and moves finished apps to the bottom. The Homebrew page does the same during a Homebrew run.</li>
   <li>Comet&#x27;s update no longer fails with &quot;code signature is broken&quot;: Keel removes leftover Finder information from its own downloaded copy before the signature check, which is otherwise as strict as before. Versions refused for their signature earlier are checked again.</li>
   <li>A row no longer says &quot;ready: restart to install&quot; (or offers an update) for a version that is already installed.</li>
-</ul>
-    <h3>1.15.7 · 4 Dec</h3>
-    <ul>
-  <li>Keel follows Homebrew when it renames a cask (Cursor&#x27;s cask is now grok-build-app), so renamed apps keep their Homebrew updates.</li>
-  <li>Cursor (now Grok Build) waits for its own update service, like Claude: while Homebrew is ahead, the row reads &quot;Grok Build updates itself · 3.33.17 out, not yet offered to this Mac&quot;, isn&#x27;t counted and isn&#x27;t in Update All. Update Anyway in the row&#x27;s ⋯ menu installs it now.</li>
-  <li>Apps that update through their developer&#x27;s installer, such as Logi Options+, now show on Updates when a newer version is out (&quot;updates itself, open it to install&quot;) with Open. They aren&#x27;t counted or included in Update All.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>

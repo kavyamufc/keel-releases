@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "1.15.10",
+   "notes": [
+    "A Homebrew update is offered only once Homebrew on your Mac has that version. If its catalog is behind, Keel refreshes it during the check; no more \"The installer reported success, but … is still …\" when Homebrew lags its website.",
+    "Each row stops spinning the moment its own app is done, showing \"Updated to …\" or its error, instead of waiting for the whole run.",
+    "Apps updated in a run stay at the bottom of Updates until the next check."
+   ]
+  },
+  {
    "version": "1.15.9",
    "notes": [
     "An app that updates itself (or that you update outside Keel) now leaves Updates the moment its new version lands on disk: \"open it to install\" and \"ready: restart to install\" lines go away at once, without waiting for a check."
