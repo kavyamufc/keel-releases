@@ -104,6 +104,15 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.11</h2>
+    <ul>
+  <li>A download that has had no data for 20 seconds now says what it&#x27;s waiting for, e.g. &quot;Still connecting to release-assets.githubusercontent.com · 1 min&quot;.</li>
+  <li>When an app Homebrew installed already has Homebrew&#x27;s newest version on disk (updated by Keel from another source), Keel brings Homebrew&#x27;s record in line by itself after a check, when the app is closed and no password is needed.</li>
+  <li>Qwen is covered: Keel reads Qwen&#x27;s real update feed instead of the test address built into the app.</li>
+  <li>Nexterm shows when a newer version is out on GitHub (&quot;updates itself, open it to install&quot;); Keel doesn&#x27;t install it, as it has no developer signature.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.10</h2>
     <ul>
   <li>A Homebrew update is offered only once Homebrew on your Mac has that version. If its catalog is behind, Keel refreshes it during the check; no more &quot;The installer reported success, but … is still …&quot; when Homebrew lags its website.</li>

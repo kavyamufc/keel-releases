@@ -3,6 +3,29 @@
     <channel>
         <title>Keel</title>
         <item>
+            <title>1.15.11</title>
+            <pubDate>Sun, 06 Dec 2026 11:51:06 +0530</pubDate>
+            <sparkle:version>295</sparkle:version>
+            <sparkle:shortVersionString>1.15.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+  <li>A download that has had no data for 20 seconds now says what it&#x27;s waiting for, e.g. &quot;Still connecting to release-assets.githubusercontent.com · 1 min&quot;.</li>
+  <li>When an app Homebrew installed already has Homebrew&#x27;s newest version on disk (updated by Keel from another source), Keel brings Homebrew&#x27;s record in line by itself after a check, when the app is closed and no password is needed.</li>
+  <li>Qwen is covered: Keel reads Qwen&#x27;s real update feed instead of the test address built into the app.</li>
+  <li>Nexterm shows when a newer version is out on GitHub (&quot;updates itself, open it to install&quot;); Keel doesn&#x27;t install it, as it has no developer signature.</li>
+</ul>
+]]></description>
+            <enclosure url="https://kavyamufc.github.io/keel-releases/Keel-1.15.11.zip" length="6465023" type="application/octet-stream" sparkle:edSignature="sczdTXhMJ+1zK2/D+j2d135zbnZR84A04JNT7nsJUbJs13+pdwm4el25jWtQqE/oAfTh53gCXp0ZiFNqdCodCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel295-291.delta" sparkle:deltaFrom="291" length="626566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oAmTNac5AezJH7hZpyTITsG8dNvTWYM5hAWj78/oqX5ImOen1xX9PN6B4bP70UNwX6Wq1A5tXb6dhvauKs6kCw=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel295-289.delta" sparkle:deltaFrom="289" length="672994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PIFV2d++t7nktQfYbMv6pMmpAF4R2CxGpg1vlCdBQ14TUV5ehgD6Ja3h7gjDfH1uE6LsODnSF2e56xPo4Ru4Cg=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel295-287.delta" sparkle:deltaFrom="287" length="690302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="f16QdGmA6lr+Km7vwfxJwUHgcfu2hAdaDTBHJZELPhZ1br++sODt23LEhU+nLlpkujt88XBHRSARmBUNG3v5AA=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel295-284.delta" sparkle:deltaFrom="284" length="798374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pJ3R3iESPY4OYQaqA2B64KKrgeo3zvFahLyiSGXYiEpzj4dGrvMMRWRi+qSk19ia8M1sNERx7ec4XYeBij3xAw=="/>
+                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel295-282.delta" sparkle:deltaFrom="282" length="806358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xva2mQfc5mtHzittznMof9mkW7WbmmGfH0E6q64fLtAr+s7RUtBXWkbTQeV5apuWJC7+P7ZotTKSk9X7ts4FCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.15.10</title>
             <pubDate>Sat, 05 Dec 2026 15:28:58 +0530</pubDate>
             <sparkle:version>291</sparkle:version>
@@ -42,28 +65,6 @@
                 <enclosure url="https://kavyamufc.github.io/keel-releases/Keel289-282.delta" sparkle:deltaFrom="282" length="641818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gCen5ChSLxmOZdmgEaqdYDzSwXC63gWH+r7X8y8towXhuzcC8xKnBp+nOnDcArHt4UDhyreILhe2tkTXXte0DQ=="/>
                 <enclosure url="https://kavyamufc.github.io/keel-releases/Keel289-280.delta" sparkle:deltaFrom="280" length="674734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gLHEQegLxYRwf3d1gVg3rw6OsIsCKj8ooZq8ON43o1UY4gZhXeEyrlwOY5PDN54gRnuH1ThHFZ9yRLXSUv1KDQ=="/>
                 <enclosure url="https://kavyamufc.github.io/keel-releases/Keel289-278.delta" sparkle:deltaFrom="278" length="690018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CdWWY8199+drez+MpzB2qzBEDQrpKKIx/ih6dvTC414HAKPG4U0MBLawsXOFn+xYkh43JCTGiA0IW+u9GUT8BQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.15.8</title>
-            <pubDate>Fri, 04 Dec 2026 11:18:54 +0530</pubDate>
-            <sparkle:version>287</sparkle:version>
-            <sparkle:shortVersionString>1.15.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-  <li>During an update run, Updates keeps what needs you (a question or an error) at the top, then what is downloading or installing, then updates you didn&#x27;t start, and moves finished apps to the bottom. The Homebrew page does the same during a Homebrew run.</li>
-  <li>Comet&#x27;s update no longer fails with &quot;code signature is broken&quot;: Keel removes leftover Finder information from its own downloaded copy before the signature check, which is otherwise as strict as before. Versions refused for their signature earlier are checked again.</li>
-  <li>A row no longer says &quot;ready: restart to install&quot; (or offers an update) for a version that is already installed.</li>
-</ul>
-]]></description>
-            <enclosure url="https://kavyamufc.github.io/keel-releases/Keel-1.15.8.zip" length="6413568" type="application/octet-stream" sparkle:edSignature="sbAyvTEshGR1YC0zEi5tdMXG/byic8qx3LBHjnshwKTmOsCYYpaQ+mazTysHirFXbH+wLGgRY8IbLd5XddoRAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel287-284.delta" sparkle:deltaFrom="284" length="570026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sdnL/J0DM4taG9wWvUAHJTSm5NMJxvzMDH2gBxmxCreOOBgqqQ08kat48WN206pkXc6Kml2LiiNsfz4k8bOFDw=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel287-282.delta" sparkle:deltaFrom="282" length="637918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BA2wvgVO48+wahBv11owMJiLzL9EWWJaFC5Dm3BzBTE6spS6SphCThaJTBSFgpfFaQSyyUOwFzl1PQDsIXJRAw=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel287-280.delta" sparkle:deltaFrom="280" length="677102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+T2uDnZ5hE6xg0JlEhfA1pCfte/ylXaz9ApG65O4lPtdykvukYiblDkd6dIqPh1AF3CW/MxItlvo+TmQd+zmDQ=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel287-278.delta" sparkle:deltaFrom="278" length="680974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="stceYSs9Zmi6aV2IRJX/h4rH7bkr4bZbS+9vIA3OOotZGAZCA7QANFEsc62NJe2U0Mbxd6SVNZhuGiBz6jYeBg=="/>
-                <enclosure url="https://kavyamufc.github.io/keel-releases/Keel287-276.delta" sparkle:deltaFrom="276" length="754010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OW0K9WFrvOlrJ/XPIA9zNek7mh6iNFyGMstOiSy0v6J4hu0+2tWF5IH70MyBWTZEmZFKBHqOvTCosZAyS25fCg=="/>
             </sparkle:deltas>
         </item>
     </channel>

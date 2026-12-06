@@ -1,6 +1,15 @@
 {
  "versions": [
   {
+   "version": "1.15.11",
+   "notes": [
+    "A download that has had no data for 20 seconds now says what it's waiting for, e.g. \"Still connecting to release-assets.githubusercontent.com · 1 min\".",
+    "When an app Homebrew installed already has Homebrew's newest version on disk (updated by Keel from another source), Keel brings Homebrew's record in line by itself after a check, when the app is closed and no password is needed.",
+    "Qwen is covered: Keel reads Qwen's real update feed instead of the test address built into the app.",
+    "Nexterm shows when a newer version is out on GitHub (\"updates itself, open it to install\"); Keel doesn't install it, as it has no developer signature."
+   ]
+  },
+  {
    "version": "1.15.10",
    "notes": [
     "A Homebrew update is offered only once Homebrew on your Mac has that version. If its catalog is behind, Keel refreshes it during the check; no more \"The installer reported success, but … is still …\" when Homebrew lags its website.",
