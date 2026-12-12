@@ -104,6 +104,13 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.12</h2>
+    <ul>
+  <li>Fixed: a Homebrew update could stay at &quot;Installing…&quot; forever when the run&#x27;s Touch ID session closed under it. A command whose session ends now stops at once and runs again outside it, and the session closes only after its command has finished.</li>
+  <li>A Homebrew step that says nothing for 15 minutes is stopped and reported (&quot;Homebrew stopped answering · nothing was changed&quot;), so a row can&#x27;t spin for hours.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.11</h2>
     <ul>
   <li>A download that has had no data for 20 seconds now says what it&#x27;s waiting for, e.g. &quot;Still connecting to release-assets.githubusercontent.com · 1 min&quot;.</li>

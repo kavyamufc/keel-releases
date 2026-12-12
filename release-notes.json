@@ -1,6 +1,13 @@
 {
  "versions": [
   {
+   "version": "1.15.12",
+   "notes": [
+    "Fixed: a Homebrew update could stay at \"Installing…\" forever when the run's Touch ID session closed under it. A command whose session ends now stops at once and runs again outside it, and the session closes only after its command has finished.",
+    "A Homebrew step that says nothing for 15 minutes is stopped and reported (\"Homebrew stopped answering · nothing was changed\"), so a row can't spin for hours."
+   ]
+  },
+  {
    "version": "1.15.11",
    "notes": [
     "A download that has had no data for 20 seconds now says what it's waiting for, e.g. \"Still connecting to release-assets.githubusercontent.com · 1 min\".",
