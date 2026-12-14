@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.12 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.13 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,12 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.13 · 14 Dec</h3>
+    <ul>
+  <li>Updates: each card has a very light tint for where it stands: green updated, red failed, amber needs you, blue in progress. A failed card stays red until the app is updated or checked again.</li>
+  <li>Apps that install their own updates (like Nexterm) are announced as &quot;Keel now watches … updates&quot;, with what to do. Clicking the notification opens Keel on that app, and its row has an Open button when a newer version is out.</li>
+  <li>Fixed: a Homebrew download whose size the server didn&#x27;t report in time stayed at &quot;Still connecting&quot;. It now shows the megabytes downloaded, and switches to a percentage once the size is known.</li>
+</ul>
     <h3>1.15.12 · 12 Dec</h3>
     <ul>
   <li>Fixed: a Homebrew update could stay at &quot;Installing…&quot; forever when the run&#x27;s Touch ID session closed under it. A command whose session ends now stops at once and runs again outside it, and the session closes only after its command has finished.</li>
@@ -150,12 +156,6 @@
   <li>When an app Homebrew installed already has Homebrew&#x27;s newest version on disk (updated by Keel from another source), Keel brings Homebrew&#x27;s record in line by itself after a check, when the app is closed and no password is needed.</li>
   <li>Qwen is covered: Keel reads Qwen&#x27;s real update feed instead of the test address built into the app.</li>
   <li>Nexterm shows when a newer version is out on GitHub (&quot;updates itself, open it to install&quot;); Keel doesn&#x27;t install it, as it has no developer signature.</li>
-</ul>
-    <h3>1.15.10 · 5 Dec</h3>
-    <ul>
-  <li>A Homebrew update is offered only once Homebrew on your Mac has that version. If its catalog is behind, Keel refreshes it during the check; no more &quot;The installer reported success, but … is still …&quot; when Homebrew lags its website.</li>
-  <li>Each row stops spinning the moment its own app is done, showing &quot;Updated to …&quot; or its error, instead of waiting for the whole run.</li>
-  <li>Apps updated in a run stay at the bottom of Updates until the next check.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>
