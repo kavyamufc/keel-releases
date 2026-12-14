@@ -1,6 +1,13 @@
 {
  "versions": [
   {
+   "version": "1.15.14",
+   "notes": [
+    "Homebrew works like Updates: every package in a run stays listed, even with \"Only updates\" on. Updated ones move to the bottom with \"Updated to <version>\", until the next run or check.",
+    "Homebrew rows have the same light tints as Updates: green updated, red failed, amber needs you, blue in progress."
+   ]
+  },
+  {
    "version": "1.15.13",
    "notes": [
     "Updates: each card has a very light tint for where it stands: green updated, red failed, amber needs you, blue in progress. A failed card stays red until the app is updated or checked again.",

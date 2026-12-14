@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.13 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.14 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,11 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.14 · 14 Dec</h3>
+    <ul>
+  <li>Homebrew works like Updates: every package in a run stays listed, even with &quot;Only updates&quot; on. Updated ones move to the bottom with &quot;Updated to &lt;version&gt;&quot;, until the next run or check.</li>
+  <li>Homebrew rows have the same light tints as Updates: green updated, red failed, amber needs you, blue in progress.</li>
+</ul>
     <h3>1.15.13 · 14 Dec</h3>
     <ul>
   <li>Updates: each card has a very light tint for where it stands: green updated, red failed, amber needs you, blue in progress. A failed card stays red until the app is updated or checked again.</li>
@@ -149,13 +154,6 @@
     <ul>
   <li>Fixed: a Homebrew update could stay at &quot;Installing…&quot; forever when the run&#x27;s Touch ID session closed under it. A command whose session ends now stops at once and runs again outside it, and the session closes only after its command has finished.</li>
   <li>A Homebrew step that says nothing for 15 minutes is stopped and reported (&quot;Homebrew stopped answering · nothing was changed&quot;), so a row can&#x27;t spin for hours.</li>
-</ul>
-    <h3>1.15.11 · 6 Dec</h3>
-    <ul>
-  <li>A download that has had no data for 20 seconds now says what it&#x27;s waiting for, e.g. &quot;Still connecting to release-assets.githubusercontent.com · 1 min&quot;.</li>
-  <li>When an app Homebrew installed already has Homebrew&#x27;s newest version on disk (updated by Keel from another source), Keel brings Homebrew&#x27;s record in line by itself after a check, when the app is closed and no password is needed.</li>
-  <li>Qwen is covered: Keel reads Qwen&#x27;s real update feed instead of the test address built into the app.</li>
-  <li>Nexterm shows when a newer version is out on GitHub (&quot;updates itself, open it to install&quot;); Keel doesn&#x27;t install it, as it has no developer signature.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>
