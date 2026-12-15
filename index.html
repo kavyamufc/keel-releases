@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.14 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.15 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,12 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.15 · 15 Dec</h3>
+    <ul>
+  <li>A Homebrew download that a server won&#x27;t resume (Postman&#x27;s) no longer fails on every try: Keel deletes that app&#x27;s half-finished download and starts it again from the beginning.</li>
+  <li>A half-finished download left from an earlier try (10 minutes old or more) is cleared before a new one starts.</li>
+  <li>A download that stops getting data says so after 2 minutes: &quot;No data for 2 min · &lt;app&gt;&#x27;s server stopped sending&quot;. Stop stays yours.</li>
+</ul>
     <h3>1.15.14 · 14 Dec</h3>
     <ul>
   <li>Homebrew works like Updates: every package in a run stays listed, even with &quot;Only updates&quot; on. Updated ones move to the bottom with &quot;Updated to &lt;version&gt;&quot;, until the next run or check.</li>
@@ -149,11 +155,6 @@
   <li>Updates: each card has a very light tint for where it stands: green updated, red failed, amber needs you, blue in progress. A failed card stays red until the app is updated or checked again.</li>
   <li>Apps that install their own updates (like Nexterm) are announced as &quot;Keel now watches … updates&quot;, with what to do. Clicking the notification opens Keel on that app, and its row has an Open button when a newer version is out.</li>
   <li>Fixed: a Homebrew download whose size the server didn&#x27;t report in time stayed at &quot;Still connecting&quot;. It now shows the megabytes downloaded, and switches to a percentage once the size is known.</li>
-</ul>
-    <h3>1.15.12 · 12 Dec</h3>
-    <ul>
-  <li>Fixed: a Homebrew update could stay at &quot;Installing…&quot; forever when the run&#x27;s Touch ID session closed under it. A command whose session ends now stops at once and runs again outside it, and the session closes only after its command has finished.</li>
-  <li>A Homebrew step that says nothing for 15 minutes is stopped and reported (&quot;Homebrew stopped answering · nothing was changed&quot;), so a row can&#x27;t spin for hours.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>

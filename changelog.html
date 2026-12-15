@@ -104,6 +104,14 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.15</h2>
+    <ul>
+  <li>A Homebrew download that a server won&#x27;t resume (Postman&#x27;s) no longer fails on every try: Keel deletes that app&#x27;s half-finished download and starts it again from the beginning.</li>
+  <li>A half-finished download left from an earlier try (10 minutes old or more) is cleared before a new one starts.</li>
+  <li>A download that stops getting data says so after 2 minutes: &quot;No data for 2 min · &lt;app&gt;&#x27;s server stopped sending&quot;. Stop stays yours.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.14</h2>
     <ul>
   <li>Homebrew works like Updates: every package in a run stays listed, even with &quot;Only updates&quot; on. Updated ones move to the bottom with &quot;Updated to &lt;version&gt;&quot;, until the next run or check.</li>

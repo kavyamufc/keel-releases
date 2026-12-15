@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "1.15.15",
+   "notes": [
+    "A Homebrew download that a server won't resume (Postman's) no longer fails on every try: Keel deletes that app's half-finished download and starts it again from the beginning.",
+    "A half-finished download left from an earlier try (10 minutes old or more) is cleared before a new one starts.",
+    "A download that stops getting data says so after 2 minutes: \"No data for 2 min · <app>'s server stopped sending\". Stop stays yours."
+   ]
+  },
+  {
    "version": "1.15.14",
    "notes": [
     "Homebrew works like Updates: every package in a run stays listed, even with \"Only updates\" on. Updated ones move to the bottom with \"Updated to <version>\", until the next run or check.",
