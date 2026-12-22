@@ -113,7 +113,7 @@
     <h1>Keel</h1>
     <p class="lead">Keeps the apps on your Mac up to date, and checks every download before it installs it.</p>
     <a class="download" href="Keel-latest.dmg">Download Keel</a>
-    <p class="version"><!-- version -->Version 1.15.16 · December 2026 · macOS 14 or later<!-- /version --></p>
+    <p class="version"><!-- version -->Version 1.15.17 · December 2026 · macOS 14 or later<!-- /version --></p>
   </header>
 
   <video class="shot" src="keel-film.mp4" poster="film-poster.jpg" controls preload="none" playsinline
@@ -139,6 +139,13 @@
   <!-- whatsnew -->
   <section>
     <h2>What's new</h2>
+    <h3>1.15.17 · 22 Dec</h3>
+    <ul>
+  <li>Old app copies take much less space: Keel now keeps only the newest saved copy of each app, so apps that update often no longer pile up. Older copies you already have are removed the first time this version opens. Undo Last Update works as before. To keep more, choose 2, 3 or All in Settings › Backups › &quot;Copies to keep per app&quot;.</li>
+  <li>New &quot;Manage Copies…&quot; in Activity and Settings › Backups: every saved copy by app, the biggest first, with its size. Tick the ones you don&#x27;t need, or &quot;Select older copies&quot;, and delete them together.</li>
+  <li>Deleting a saved copy asks first and says which updates can no longer be undone. A copy that can&#x27;t be deleted stays listed with the reason.</li>
+  <li>Copies on an external disk stay listed while the disk isn&#x27;t connected.</li>
+</ul>
     <h3>1.15.16 · 22 Dec</h3>
     <ul>
   <li>An App Store update no longer fails with &quot;The installer reported success, but … is still …&quot; just after a new version comes out: when mas does nothing, Keel tries that app once more in the same run, skipping mas&#x27;s own version check.</li>
@@ -149,11 +156,6 @@
   <li>A Homebrew download that a server won&#x27;t resume (Postman&#x27;s) no longer fails on every try: Keel deletes that app&#x27;s half-finished download and starts it again from the beginning.</li>
   <li>A half-finished download left from an earlier try (10 minutes old or more) is cleared before a new one starts.</li>
   <li>A download that stops getting data says so after 2 minutes: &quot;No data for 2 min · &lt;app&gt;&#x27;s server stopped sending&quot;. Stop stays yours.</li>
-</ul>
-    <h3>1.15.14 · 14 Dec</h3>
-    <ul>
-  <li>Homebrew works like Updates: every package in a run stays listed, even with &quot;Only updates&quot; on. Updated ones move to the bottom with &quot;Updated to &lt;version&gt;&quot;, until the next run or check.</li>
-  <li>Homebrew rows have the same light tints as Updates: green updated, red failed, amber needs you, blue in progress.</li>
 </ul>
     <p class="muted"><a href="changelog.html">Every version</a></p>
   </section>

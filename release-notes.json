@@ -1,6 +1,15 @@
 {
  "versions": [
   {
+   "version": "1.15.17",
+   "notes": [
+    "Old app copies take much less space: Keel now keeps only the newest saved copy of each app, so apps that update often no longer pile up. Older copies you already have are removed the first time this version opens. Undo Last Update works as before. To keep more, choose 2, 3 or All in Settings › Backups › \"Copies to keep per app\".",
+    "New \"Manage Copies…\" in Activity and Settings › Backups: every saved copy by app, the biggest first, with its size. Tick the ones you don't need, or \"Select older copies\", and delete them together.",
+    "Deleting a saved copy asks first and says which updates can no longer be undone. A copy that can't be deleted stays listed with the reason.",
+    "Copies on an external disk stay listed while the disk isn't connected."
+   ]
+  },
+  {
    "version": "1.15.16",
    "notes": [
     "An App Store update no longer fails with \"The installer reported success, but … is still …\" just after a new version comes out: when mas does nothing, Keel tries that app once more in the same run, skipping mas's own version check.",
