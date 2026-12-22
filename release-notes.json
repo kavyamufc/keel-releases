@@ -1,6 +1,13 @@
 {
  "versions": [
   {
+   "version": "1.15.16",
+   "notes": [
+    "An App Store update no longer fails with \"The installer reported success, but … is still …\" just after a new version comes out: when mas does nothing, Keel tries that app once more in the same run, skipping mas's own version check.",
+    "If the App Store still isn't handing the version out, the row says \"The App Store isn't handing out <version> yet · try again later\". It waits, and isn't counted as a failure."
+   ]
+  },
+  {
    "version": "1.15.15",
    "notes": [
     "A Homebrew download that a server won't resume (Postman's) no longer fails on every try: Keel deletes that app's half-finished download and starts it again from the beginning.",
