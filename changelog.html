@@ -104,6 +104,15 @@
     <p class="lead"><a href="./">Download Keel</a></p>
   </header>
   <section>
+    <h2>Keel 1.15.18</h2>
+    <ul>
+  <li>An update no longer appears on Updates during a check and then goes away: one that Homebrew on your Mac doesn&#x27;t have yet stays off the list until it can be installed.</li>
+  <li>Keel looks again by itself for those updates, every 15 minutes, up to 4 times, without a full check.</li>
+  <li>Keel makes sure Homebrew has the new version before it asks to quit an open app. If it doesn&#x27;t, the app stays open and its row says &quot;Homebrew doesn&#x27;t have &lt;version&gt; yet · try again later&quot;.</li>
+  <li>Keel&#x27;s log (~/Library/Logs/Keel/updates.log) now notes each check, what started it, and any update held back.</li>
+</ul>
+  </section>
+  <section>
     <h2>Keel 1.15.17</h2>
     <ul>
   <li>Old app copies take much less space: Keel now keeps only the newest saved copy of each app, so apps that update often no longer pile up. Older copies you already have are removed the first time this version opens. Undo Last Update works as before. To keep more, choose 2, 3 or All in Settings › Backups › &quot;Copies to keep per app&quot;.</li>
